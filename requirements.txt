@@ -1,0 +1,5 @@
+SpeechRecognition
+pyttsx3
+pyaudio
+obs-websocket-py
+pyinstaller

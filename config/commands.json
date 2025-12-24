@@ -1,0 +1,57 @@
+{
+    "buka obs": {
+        "type": "app",
+        "cmd": "obs",
+        "feedback": "Membuka OBS."
+    },
+    "setup obs": {
+        "type": "app",
+        "cmd": "$OBS",
+        "feedback": "Setup OBS aktif."
+    },
+    "setup ngoding": {
+        "type": "shell",
+        "cmd": "$EDITOR . && $BROWSER",
+        "feedback": "Execute setup ngoding"
+    },
+    "buka terminal": {
+        "type": "hotkey",
+        "cmd": "ctrl+alt+t",
+        "feedback": "Terminal dibuka."
+    },
+    "matikan komputer": {
+        "type": "shell",
+        "cmd": "shutdown now",
+        "feedback": "Execute matikan komputer"
+    },
+    "buka setting": {
+        "type": "shell",
+        "cmd": "python main.py --config",
+        "feedback": "Execute buka setting"
+    },
+    "mulai rekam": {
+        "type": "shell",
+        "cmd": "python executor/obs_wrapper.py start_record",
+        "feedback": "OBS mulai merekam."
+    },
+    "matikan rekaman": {
+        "type": "shell",
+        "cmd": "python executor/obs_wrapper.py stop_record",
+        "feedback": "Rekaman berhenti."
+    },
+    "mulai streaming": {
+        "type": "shell",
+        "cmd": "python executor/obs_wrapper.py start_stream",
+        "feedback": "Mulai streaming."
+    },
+    "stop streaming": {
+        "type": "shell",
+        "cmd": "python executor/obs_wrapper.py stop_stream",
+        "feedback": "Streaming dimatikan."
+    },
+    "buka browser": {
+        "type": "app",
+        "cmd": "$BROWSER",
+        "feedback": "Execute buka browser"
+    }
+}
